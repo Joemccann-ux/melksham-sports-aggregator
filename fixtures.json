@@ -1,10 +1,18 @@
 [
   {
+    "squad": "U18s Academy",
+    "sport": "RUGBY",
+    "badgeClass": "badge-rugby",
+    "teams": "🏉 Oakmeadians U18 Girls vs Melksham Academy",
+    "dateStr": "Sun, 6 Dec",
+    "url": "https://melkshamnews.com/melksham-u18s-academy/"
+  },
+  {
     "squad": "Fawns U14",
     "sport": "RUGBY",
     "badgeClass": "badge-rugby",
-    "teams": "North Bristol U14 – Melksham Fawn U14s",
-    "dateStr": "Sun, 29 Nov",
+    "teams": "U14s Fawns – Clee Hill & Bromyard",
+    "dateStr": "Sun, 6 Dec",
     "url": "https://melkshamnews.com/melksham-fawns-u14/"
   }
 ]
